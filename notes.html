@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Notes & PYQ - Mazi Vidhya</title>
+    <!-- Google Fonts: Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container header-content">
+            <a href="index.html" class="logo">
+                <h1>Mazi Vidhya</h1>
+                <span>Student Help & Resource Portal</span>
+            </a>
+            
+            <button class="mobile-toggle" onclick="toggleMenu()">
+                <i class="fas fa-bars"></i>
+            </button>
+
+            <nav class="nav-menu" id="navMenu">
+                <a href="index.html">Home</a>
+                <a href="javascript:void(0)" onclick="simulateRedirect('Result Portal')">Results</a>
+                <a href="javascript:void(0)" onclick="simulateRedirect('Exam Form Portal')">Exam Form</a>
+                <a href="javascript:void(0)" onclick="simulateRedirect('Scholarship')">Scholarship</a>
+                <a href="notes.html" style="color: var(--primary-color);">Notes</a>
+                <a href="index.html#contact">Contact</a>
+                <button id="theme-toggle-btn" class="theme-toggle" onclick="toggleTheme()" title="Toggle Dark/Light Mode" aria-label="Toggle Dark/Light Mode">
+                    <i id="theme-icon" class="fas fa-moon"></i>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Notes Hero Section -->
+    <section class="hero" style="padding: 4rem 0;">
+        <div class="container">
+            <h2 style="font-size: 2.5rem; margin-bottom: 0.5rem;">Study Materials & PYQs</h2>
+            <p style="margin-bottom: 0;">Download free & premium notes for all semesters.</p>
+        </div>
+    </section>
+
+    <!-- Notes Content -->
+    <section class="container" style="padding: 3rem 0; min-height: 50vh;">
+        <!-- Search Bar -->
+        <div style="max-width: 600px; margin: 0 auto 3rem; display: flex; gap: 10px;">
+            <input type="text" class="form-control" placeholder="Search subject (e.g. Physics, Java...)" style="flex-grow: 1;">
+            <button class="btn"><i class="fas fa-search"></i> Search</button>
+        </div>
+
+        <h3 style="font-size: 1.5rem; margin-bottom: 1.5rem; color: var(--text-dark); border-bottom: 2px solid var(--border-color); padding-bottom: 10px;">First Year (FY) Materials</h3>
+        <div class="jobs-grid" style="margin-bottom: 4rem;">
+            <!-- Note Card 1 -->
+            <div class="job-card">
+                <div class="job-header">
+                    <div class="job-logo" style="background: #e0f2fe; color: #0284c7;"><i class="fas fa-book"></i></div>
+                    <div class="job-badge" style="background: #dcfce7; color: #166534;">Free PDF</div>
+                </div>
+                <h3 class="job-title">Engineering Mathematics-I</h3>
+                <p class="job-company">Complete Modules 1 to 6</p>
+                <div class="job-footer">
+                    <span class="job-location">Topper Notes (Handwritten)</span>
+                    <a href="javascript:void(0)" onclick="simulateRedirect('Download PDF')" class="btn btn-outline" style="padding: 6px 16px;">Download <i class="fas fa-download"></i></a>
+                </div>
+            </div>
+
+            <!-- Note Card 2 -->
+            <div class="job-card">
+                <div class="job-header">
+                    <div class="job-logo" style="background: #fef3c7; color: #d97706;"><i class="fas fa-laptop-code"></i></div>
+                    <div class="job-badge" style="background: #fef08a; color: #854d0e;">PYQ Solved</div>
+                </div>
+                <h3 class="job-title">Programming in C</h3>
+                <p class="job-company">Last 5 Years Solved Papers</p>
+                <div class="job-footer">
+                    <span class="job-location">Premium Edition</span>
+                    <a href="javascript:void(0)" onclick="simulateRedirect('Payment Gateway')" class="btn btn-premium" style="padding: 6px 16px;">Unlock ₹49 <i class="fas fa-lock-open"></i></a>
+                </div>
+            </div>
+            
+            <!-- Note Card 3 -->
+            <div class="job-card">
+                <div class="job-header">
+                    <div class="job-logo" style="background: #fce7f3; color: #be185d;"><i class="fas fa-atom"></i></div>
+                    <div class="job-badge" style="background: #dcfce7; color: #166534;">Free PDF</div>
+                </div>
+                <h3 class="job-title">Applied Physics</h3>
+                <p class="job-company">Derivations and Formulae Sheet</p>
+                <div class="job-footer">
+                    <span class="job-location">Short Notes</span>
+                    <a href="javascript:void(0)" onclick="simulateRedirect('Download PDF')" class="btn btn-outline" style="padding: 6px 16px;">Download <i class="fas fa-download"></i></a>
+                </div>
+            </div>
+        </div>
+
+        <h3 style="font-size: 1.5rem; margin-bottom: 1.5rem; color: var(--text-dark); border-bottom: 2px solid var(--border-color); padding-bottom: 10px;">Second Year (SY) Materials</h3>
+        <p style="color: var(--text-muted); font-size: 1.1rem; text-align: center; padding: 2rem;">
+            Select your branch to view SY materials! 
+            <br><br>
+            <button class="btn btn-outline" onclick="simulateRedirect('Branch Selection')">Select Branch <i class="fas fa-filter"></i></button>
+        </p>
+
+    </section>
+
+    <!-- Footer minified for Notes Page -->
+    <footer id="contact" style="margin-top: 0; padding: 2rem 0;">
+        <div class="container">
+            <div class="footer-bottom" style="border-top: none; padding-top: 0;">
+                &copy; <script>document.write(new Date().getFullYear())</script> Mazi Vidhya. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Custom JavaScript -->
+    <script src="js/script.js"></script>
+</body>
+</html>

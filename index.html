@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mazi Vidhya - Student Help & Resource Portal</title>
+    <!-- Google Fonts: Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="container header-content">
+            <a href="#" class="logo">
+                <h1>Mazi Vidhya</h1>
+                <span>Student Help & Resource Portal</span>
+            </a>
+            
+            <button class="mobile-toggle" onclick="toggleMenu()">
+                <i class="fas fa-bars"></i>
+            </button>
+
+            <nav class="nav-menu" id="navMenu">
+                <a href="#">Home</a>
+                <a href="javascript:void(0)" onclick="simulateRedirect('Result Portal')">Results</a>
+                <a href="javascript:void(0)" onclick="simulateRedirect('Exam Form Portal')">Exam Form</a>
+                <a href="javascript:void(0)" onclick="simulateRedirect('Hall Ticket Portal')">Hall Ticket</a>
+                <a href="javascript:void(0)" onclick="simulateRedirect('Scholarship Portal')">Scholarship</a>
+                <a href="notes.html">Notes</a>
+                <a href="#jobs">Jobs</a>
+                <a href="#contact">Contact</a>
+                <button id="theme-toggle-btn" class="theme-toggle" onclick="toggleTheme()" title="Toggle Dark/Light Mode" aria-label="Toggle Dark/Light Mode">
+                    <i id="theme-icon" class="fas fa-moon"></i>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <h2>All Student Services<br>in One Place</h2>
+            <p>Check results, exam forms, hall tickets, scholarships, and notes easily from our centralized portal.</p>
+            <a href="#dashboard" class="btn"><i class="fas fa-rocket"></i> Get Started</a>
+        </div>
+    </section>
+
+    <!-- Dashboard Section -->
+    <section id="dashboard" class="container">
+        <h2 class="section-title">Student Dashboard</h2>
+        <p class="section-subtitle">Quick access to essential services</p>
+
+        <div class="dashboard-grid">
+            <!-- Card 1 -->
+            <div class="card">
+                <div class="card-icon"><i class="fas fa-poll-h"></i></div>
+                <h3>Result Check</h3>
+                <p>Check your latest semester and yearly examination results instantly.</p>
+                <a href="javascript:void(0)" onclick="simulateRedirect('Official Result Portal')" class="btn btn-outline">Check Result <i class="fas fa-arrow-right"></i></a>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="card">
+                <div class="card-icon"><i class="fas fa-file-signature"></i></div>
+                <h3>Exam Form</h3>
+                <p>Fill out and submit your upcoming semester examination forms.</p>
+                <a href="javascript:void(0)" onclick="simulateRedirect('Exam Form Portal')" class="btn btn-outline">Fill Form <i class="fas fa-arrow-right"></i></a>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="card">
+                <div class="card-icon"><i class="fas fa-id-card"></i></div>
+                <h3>Hall Ticket</h3>
+                <p>Download and print your examination hall tickets before exams.</p>
+                <a href="javascript:void(0)" onclick="simulateRedirect('Hall Ticket Portal')" class="btn btn-outline">Download <i class="fas fa-arrow-right"></i></a>
+            </div>
+
+            <!-- Card 4 -->
+            <div class="card">
+                <div class="card-icon"><i class="fas fa-graduation-cap"></i></div>
+                <h3>Scholarship</h3>
+                <p>Apply for MahaDBT and other government student scholarships.</p>
+                <a href="javascript:void(0)" onclick="simulateRedirect('MahaDBT Scholarship Portal')" class="btn btn-outline">Apply Now <i class="fas fa-arrow-right"></i></a>
+            </div>
+
+            <!-- Card 5 -->
+            <div class="card">
+                <div class="card-icon"><i class="fas fa-university"></i></div>
+                <h3>University Website</h3>
+                <p>Navigate to the official official university portal for authentic details.</p>
+                <a href="javascript:void(0)" onclick="simulateRedirect('Official University Website')" class="btn btn-outline">Visit Portal <i class="fas fa-arrow-right"></i></a>
+            </div>
+
+            <!-- Card 6 -->
+            <div class="card">
+                <div class="card-icon"><i class="fas fa-book-open"></i></div>
+                <h3>Notes & PYQ</h3>
+                <p>Access previous year question papers and study materials.</p>
+                <a href="notes.html" class="btn">View Materials <i class="fas fa-arrow-right"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Updates & Tools Section -->
+    <section class="container split-section">
+        
+        <!-- Latest Updates -->
+        <div class="updates-container">
+            <h3><i class="fas fa-bell" style="color: var(--primary-color);"></i> Latest Updates</h3>
+            
+            <a href="#" class="update-item">
+                <div class="update-icon"><i class="fas fa-circle"></i></div>
+                <div class="update-text">
+                    <h4>SYBSc Result OUT <span class="badge-new">New</span></h4>
+                    <p>Results for Summer 2023 examinations are now live.</p>
+                </div>
+            </a>
+            
+            <a href="#" class="update-item">
+                <div class="update-icon"><i class="fas fa-circle"></i></div>
+                <div class="update-text">
+                    <h4>Exam Form Last Date Extended <span class="badge-new">New</span></h4>
+                    <p>Submit your exam forms before the 25th of this month without late fees.</p>
+                </div>
+            </a>
+
+            <a href="#" class="update-item">
+                <div class="update-icon"><i class="fas fa-circle" style="color: var(--border-color);"></i></div>
+                <div class="update-text">
+                    <h4>Scholarship Form Process Started</h4>
+                    <p>MahaDBT fresh applications and renewals are open.</p>
+                </div>
+            </a>
+
+            <a href="#" class="update-item">
+                <div class="update-icon"><i class="fas fa-circle" style="color: var(--border-color);"></i></div>
+                <div class="update-text">
+                    <h4>Timetable Released</h4>
+                    <p>Winter examination timetable has been published.</p>
+                </div>
+            </a>
+        </div>
+
+        <!-- Student Tools & Notes -->
+        <div id="notes">
+            <h3 style="font-size: 1.5rem; margin-bottom: 1.5rem; color: var(--text-dark);">Student Tools</h3>
+            <div class="tools-list">
+                <a href="javascript:void(0)" onclick="openModal('cgpaModal')" class="tool-card">
+                    <div class="tool-icon"><i class="fas fa-calculator"></i></div>
+                    <div class="tool-content">
+                        <h4>CGPA Calculator</h4>
+                        <p style="font-size: 0.85rem; color: var(--text-muted);">Average your SGPA to CGPA</p>
+                    </div>
+                </a>
+                
+                <a href="javascript:void(0)" onclick="openModal('percModal')" class="tool-card">
+                    <div class="tool-icon"><i class="fas fa-percent"></i></div>
+                    <div class="tool-content">
+                        <h4>Percentage Calculator</h4>
+                        <p style="font-size: 0.85rem; color: var(--text-muted);">CGPA to Percentage conversion</p>
+                    </div>
+                </a>
+
+                <a href="javascript:void(0)" onclick="openModal('attModal')" class="tool-card">
+                    <div class="tool-icon"><i class="fas fa-clipboard-user"></i></div>
+                    <div class="tool-content">
+                        <h4>Attendance Calculator</h4>
+                        <p style="font-size: 0.85rem; color: var(--text-muted);">Plan your leaves safely</p>
+                    </div>
+                </a>
+            </div>
+
+            <h3 style="font-size: 1.5rem; margin-bottom: 1.5rem; color: var(--text-dark);">Study Resources</h3>
+            <div class="notes-grid">
+                <div class="note-card">
+                    <h4>Free Notes</h4>
+                    <p>Standard materials</p>
+                    <a href="#" class="btn btn-outline" style="width: 100%; padding: 8px;">Explore <i class="fas fa-arrow-right" style="font-size: 0.8rem;"></i></a>
+                </div>
+                <div class="note-card">
+                    <h4>Premium Notes</h4>
+                    <p>Handwritten & PYQ Solved</p>
+                    <a href="#" class="btn btn-premium" style="width: 100%; padding: 8px;">Buy Now <i class="fas fa-shopping-cart" style="font-size: 0.8rem;"></i></a>
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- Jobs & Internships Section -->
+    <section id="jobs" class="container">
+        <h2 class="section-title">Jobs & Internships</h2>
+        <p class="section-subtitle">Jumpstart your career with top opportunities</p>
+
+        <div class="jobs-grid">
+            <!-- Job 1 -->
+            <div class="job-card">
+                <div class="job-header">
+                    <div class="job-logo">TCS</div>
+                    <div class="job-badge">Full Time</div>
+                </div>
+                <h3 class="job-title">TCS Ninja Hiring</h3>
+                <p class="job-company">Tata Consultancy Services</p>
+                <div class="job-footer">
+                    <span class="job-location"><i class="fas fa-map-marker-alt"></i> Pan India</span>
+                    <a href="#" class="btn btn-outline" style="padding: 6px 16px; font-size: 0.9rem;">View</a>
+                </div>
+            </div>
+
+            <!-- Job 2 -->
+            <div class="job-card">
+                <div class="job-header">
+                    <div class="job-logo" style="background: #e0e7ff; color: #4338ca;">W</div>
+                    <div class="job-badge" style="background: #dbeafe; color: #1e3a8a;">Internship</div>
+                </div>
+                <h3 class="job-title">Software Dev Intern</h3>
+                <p class="job-company">Wipro Technologies</p>
+                <div class="job-footer">
+                    <span class="job-location"><i class="fas fa-map-marker-alt"></i> Remote</span>
+                    <a href="#" class="btn btn-outline" style="padding: 6px 16px; font-size: 0.9rem;">View</a>
+                </div>
+            </div>
+
+            <!-- Job 3 -->
+            <div class="job-card">
+                <div class="job-header">
+                    <div class="job-logo" style="background: #fce7f3; color: #be185d;">A</div>
+                    <div class="job-badge">Full Time</div>
+                </div>
+                <h3 class="job-title">Associate Engineer</h3>
+                <p class="job-company">Accenture</p>
+                <div class="job-footer">
+                    <span class="job-location"><i class="fas fa-map-marker-alt"></i> Pune, India</span>
+                    <a href="#" class="btn btn-outline" style="padding: 6px 16px; font-size: 0.9rem;">View</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modals for Calculators -->
+    <!-- CGPA Modal -->
+    <div id="cgpaModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>CGPA Calculator</h3>
+                <span class="close-modal" onclick="closeModal('cgpaModal')">&times;</span>
+            </div>
+            <div class="modal-body">
+                <p style="margin-bottom: 1rem; font-size: 0.9rem; color: var(--text-muted);">Enter SGPA for all completed semesters separated by commas (e.g., 8.5, 9.0, 8.8).</p>
+                <div class="form-group">
+                    <label>All SGPAs:</label>
+                    <input type="text" id="sgpaList" placeholder="8.5, 9.0, 8.8" class="form-control">
+                </div>
+                <button class="btn" style="width: 100%; margin-top: 10px;" onclick="calcCGPA()">Calculate CGPA</button>
+                <div id="cgpaResult" class="calc-result" style="display: none;"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Percentage Modal -->
+    <div id="percModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Percentage Calculator</h3>
+                <span class="close-modal" onclick="closeModal('percModal')">&times;</span>
+            </div>
+            <div class="modal-body">
+                <div class="form-group">
+                    <label>Enter CGPA:</label>
+                    <input type="number" id="cgpaVal" step="0.01" min="0" max="10" placeholder="e.g. 8.5" class="form-control">
+                </div>
+                <div class="form-group">
+                    <label>Multiplier Formula:</label>
+                    <select id="cgpaMultiplier" class="form-control">
+                        <option value="9.5">Multiply by 9.5 (Mumbai Univ, CBSE, etc.)</option>
+                        <option value="10">Multiply by 10 (Some Engineering Univs)</option>
+                        <option value="minus7.5">Multiply by 10 and Subtract 7.5 (SPPU)</option>
+                    </select>
+                </div>
+                <button class="btn" style="width: 100%; margin-top: 10px;" onclick="calcPercentage()">Calculate Percentage</button>
+                <div id="percResult" class="calc-result" style="display: none;"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Attendance Modal -->
+    <div id="attModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Attendance Calculator</h3>
+                <span class="close-modal" onclick="closeModal('attModal')">&times;</span>
+            </div>
+            <div class="modal-body">
+                <div class="form-group">
+                    <label>Total Classes Conducted:</label>
+                    <input type="number" id="totalClasses" min="1" placeholder="e.g. 40" class="form-control">
+                </div>
+                <div class="form-group">
+                    <label>Total Classes Attended:</label>
+                    <input type="number" id="attendedClasses" min="0" placeholder="e.g. 28" class="form-control">
+                </div>
+                <div class="form-group">
+                    <label>Target Attendance (%):</label>
+                    <input type="number" id="targetAtt" min="1" max="100" value="75" class="form-control">
+                </div>
+                <button class="btn" style="width: 100%; margin-top: 10px;" onclick="calcAttendance()">Calculate</button>
+                <div id="attResult" class="calc-result" style="display: none;"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <div class="container">
+            <div class="footer-grid">
+                <!-- Brand Info -->
+                <div class="footer-brand">
+                    <h3>Mazi Vidhya</h3>
+                    <p>Your ultimate student help portal providing fast access to results, exam details, scholarships, and resources.</p>
+                    <div class="disclaimer">
+                        <strong>Disclaimer:</strong> This website (Mazi Vidhya) is an independent student help portal and is not affiliated with any university or government organization.
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#dashboard">Dashboard</a></li>
+                        <li><a href="#notes">Study Notes</a></li>
+                        <li><a href="#jobs">Jobs & Internships</a></li>
+                        <li><a href="#">Latest Updates</a></li>
+                    </ul>
+                </div>
+
+                <!-- Support Links -->
+                <div class="footer-links">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Use</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                &copy; <script>document.write(new Date().getFullYear())</script> Mazi Vidhya. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Custom JavaScript -->
+    <script src="js/script.js"></script>
+</body>
+</html>
